@@ -1,74 +1,25 @@
-## Hi there 👋
-
-<!-
-**deurai000/deurai000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
 # Samir Rai
 
-**Intelligence Computing Student | Software Developer in Training**
+I study Intelligence Computing at Dong-Eui University in South Korea. I build web applications with PHP and Python, from a campus complaint tracker to a mobile remote control for Windows.
 
-Dong-Eui University, South Korea
+## Selected projects
 
-## About Me
+### [University Complaint Management System](https://github.com/deurai000/University_Complaint_Management_System)
 
-I am an Intelligence Computing student with an interest in software development, artificial intelligence, cybersecurity and cloud computing.
+Students can submit complaints with attachments, track their progress, and read replies in one place. Administrators can filter submissions, update their status, and respond through a dashboard that logs administrative actions.
 
-I am developing my technical skills through university coursework, personal projects and practical software development. My goal is to build reliable software that solves real-world problems.
+**Built with** PHP, MySQL, JavaScript, HTML, and CSS.
 
-## Technical Skills
+### NEXUS · PC Controller
 
-| Category | Technologies |
-|---|---|
-| Programming | C, C++, Python, JavaScript, PHP |
-| Web Development | HTML, CSS, JavaScript, PHP, Flask |
-| Databases | MySQL, SQLite |
-| Development Tools | Git, GitHub, Visual Studio Code |
-| Computer Vision | OpenCV |
-| Software Engineering | UML, System Design, Software Testing |
+I’m developing a web interface that turns a phone or tablet into a remote control for a Windows PC.
 
-## Featured Projects
+**Built with** Python, Flask, JavaScript, and SQLite.
 
-### University Complaint Management System
-An academic web application for managing university complaints, user authentication and administrative operations.
+## Technical background
 
-**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+- **Programming** — Python, PHP, JavaScript, C, and C++
+- **Computer vision** — OpenCV
+- **Software engineering** — Git, UML, system design, and software testing
 
-[View Repository](https://github.com/deurai000/University_Complaint_Management_System)
-
-### NEXUS — PC Controller
-A personal software project designed to control Windows computers using mobile and tablet devices.
-
-**Technologies:** Python, Flask, JavaScript, SQLite
-
-**Status:** In development
-
-## Currently Learning
-
-- Artificial Intelligence and Machine Learning
-- Cybersecurity
-- Cloud Computing
-- Software Architecture
-- Data Structures and Algorithms
-
-## Professional Goals
-
-- Develop strong software engineering fundamentals.
-- Build practical and commercially viable applications.
-- Contribute to open-source projects.
-- Improve my knowledge of system design and security.
-
-## GitHub Activity
-
-![GitHub Contributions](https://ghchart.rshah.org/deurai000)
+My current studies include data structures and algorithms, machine learning, cybersecurity, and cloud computing.
